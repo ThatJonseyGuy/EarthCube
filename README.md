@@ -4,7 +4,7 @@ EarthCube 1.2 is a Minecraft Classic compatible client written in C, built on [C
 
 ## Special thanks
 
-A big thank you to **TheEarthGuy** for making the EarthCube source, and to **ThatJonseyGuy** for making the compiled Android version. 🌍
+A big thank you to **TheEarthGuy** for making the EarthCube source, and to **ThatJonseyGuy** for making the compiled Android version. 
 
 ## Contents
 
