@@ -21,6 +21,7 @@ A big thank you to **TheEarthGuy** for making the EarthCube source, and to **Tha
 - Extra client commands for movement, visuals, world tools and fun
 - Earth colour theme for the game and launcher
 - Optional "third options" that add extra twists to some commands
+- Survival 0.23a test
 
 ## Commands
 
@@ -109,7 +110,7 @@ pkg install -y clang openjdk-21 aapt d8 apksigner zip unzip curl git libglvnd-de
 ```
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EarthCube
+git clone https://github.com/earth-droid/EarthCube
 ```
 
 ```bash
