@@ -1,6 +1,6 @@
 # EarthCube
 
-EarthCube 1.0 is a Minecraft Classic compatible client written in C, built on [ClassiCube](https://github.com/ClassiCube/ClassiCube). It adds new shader styles, extra chat commands and an Earth colour theme.
+EarthCube 1.2 is a Minecraft Classic compatible client written in C, built on [ClassiCube](https://github.com/ClassiCube/ClassiCube). It adds new shader styles, extra chat commands and an Earth colour theme. Make sure to register at https://classichate.vincs.nl because it doesn't use ClassiCube services.
 
 ## Special thanks
 
