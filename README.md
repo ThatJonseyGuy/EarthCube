@@ -145,3 +145,4 @@ cp EarthCube.apk ~/storage/downloads/
 ClassiCube is under the BSD 3-Clause license. See [license.txt](license.txt) and [credits.txt](credits.txt).
 
 EarthCube is not affiliated with or endorsed by ClassiCube, Mojang, Microsoft or Minecraft.
+
